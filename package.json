@@ -1,0 +1,16 @@
+{
+  "name": "j-roach-comp1004-project",
+  "version": "1.0.0",
+  "description": "Project repository for COMP 1004",
+  "main": "l&dtoggle.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
