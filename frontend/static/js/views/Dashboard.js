@@ -1,0 +1,26 @@
+import AbstractView from "./AbstractView.js";
+
+export default class extends AbstractView{
+    constructor() {
+        super();
+        this.setTitle("Dashboard");
+    }
+
+    async getHtml(){
+        return `
+        <h1 style="
+            margin-bottom: 50px;
+        ">Work in progress</h1>
+
+        <p style="
+            margin-bottom: 50px;
+        ">text paragraph</p>
+
+        <p>
+            <a href="/posts" data-link>View Recent Posts</a>.
+        </p>
+
+
+        `;
+    }
+}

@@ -1,3 +1,5 @@
+import Dashboard from "./views/Dashboard.js";
+
 //function to make use of the History API, so that it can redirect back to a page without loading a new resource
 const navigateTo = url => { 
     history.pushState(null, null, url);
@@ -8,9 +10,9 @@ const navigateTo = url => {
 
 const router = async () =>{
     const routes = [ //whenever the user goes to the root path, this function will run
-        { path: "/", view: () => console.log("Viewing Dashboard") },
-        { path: "/posts", view: () => console.log("Viewing Posts") },
-        { path: "/settings", view: () => console.log("Viewing Settings") },
+        { path: "/", view: Dashboard },
+        //{ path: "/posts", view: () => console.log("Viewing Posts") },
+        //{ path: "/settings", view: () => console.log("Viewing Settings") },
     ]; 
 
     //Test eachroute for potential match
@@ -30,6 +32,10 @@ const router = async () =>{
             isMatch: true
         }; // if not matches, default to routes index 0
     }
+
+    const view = new match.route.view();
+
+    document.querySelector("#app").innerHTML = await view.getHtml();
 
     console.log(match.route.view());
     //prints the result of the functions, that proves that the current path on the website matches one of the paths in the routes array
