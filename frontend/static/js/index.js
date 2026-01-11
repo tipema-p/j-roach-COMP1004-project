@@ -1,4 +1,6 @@
 import Dashboard from "./views/Dashboard.js";
+import Posts from "./views/Posts.js";
+import Settings from "./views/Settings.js";
 
 //function to make use of the History API, so that it can redirect back to a page without loading a new resource
 const navigateTo = url => { 
@@ -11,8 +13,8 @@ const navigateTo = url => {
 const router = async () =>{
     const routes = [ //whenever the user goes to the root path, this function will run
         { path: "/", view: Dashboard },
-        //{ path: "/posts", view: () => console.log("Viewing Posts") },
-        //{ path: "/settings", view: () => console.log("Viewing Settings") },
+        { path: "/posts", view: Posts },
+        { path: "/settings", view: Settings },
     ]; 
 
     //Test eachroute for potential match
