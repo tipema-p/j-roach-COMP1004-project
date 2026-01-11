@@ -3,7 +3,7 @@ const path = require("path");
 
 const app = express();
 
-app.get("/", (req, res) => {
+app.get("/{*any}", (req, res) => {
    res.sendFile(path.resolve("frontend", "index.html")) ;
 })
 
