@@ -23,7 +23,7 @@ const router = async () =>{
         }; // if not matches, default to routes index 0
     }
 
-    console.log(match);
+    console.log(match.isMatch.route.view());
     //prints the result of the functions, that proves that the current path on the website matches one of the paths in the routes array
 };
 
