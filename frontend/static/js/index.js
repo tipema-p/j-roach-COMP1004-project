@@ -24,7 +24,7 @@ const router = async () =>{
     });
 
     let match = potentialMatches.find(potentialMatch => potentialMatch.isMatch);
-    // function will returen true if it is a match
+    // function will return true if it is a match
 
     if(!match){
         match = {
