@@ -35,6 +35,9 @@ const router = async () =>{
     //prints the result of the functions, that proves that the current path on the website matches one of the paths in the routes array
 };
 
+
+window.addEventListener("popstate", router);
+
 document.addEventListener("DOMContentLoaded", () => {
     document.body.addEventListener("click", e => {
         if (e.target.matches("[data-link")){
