@@ -1,3 +1,11 @@
+//function to make use of the History API, so that it can redirect back to a page without loading a new resource
+const navigateTo = url => { 
+    history.pushState(null, null, url);
+    router();
+};
+
+
+
 const router = async () =>{
     const routes = [ //whenever the user goes to the root path, this function will run
         { path: "/", view: () => console.log("Viewing Dashboard") },
@@ -28,6 +36,14 @@ const router = async () =>{
 };
 
 document.addEventListener("DOMContentLoaded", () => {
+    document.body.addEventListener("click", e => {
+        if (e.target.matches("[data-link")){
+            e.preventDefault(); //prevents default behaviour
+            navigateTo(e.target.href);
+        } //if a link (e.g., settings or path) has data-link, it prevents its default behaviour, and instead run navigateTo()
+    })
+    
+    
     router(); //runs the function once "DOMContentLoaded" is outputted
 });
 
