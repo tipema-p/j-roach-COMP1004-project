@@ -1,8 +1,8 @@
 import AbstractView from "./AbstractView.js";
 
 export default class extends AbstractView{
-    constructor() {
-        super();
+    constructor(params) {
+        super(params);
         this.setTitle("Posts");
     }
 
@@ -14,7 +14,9 @@ export default class extends AbstractView{
             margin-bottom: 50px;
         ">Welcome to the posts page</p>
 
-       
+       <p>
+            <a href="/posts/2" data-link>View the other posts page</a>.
+        </p>
 
 
         `;
