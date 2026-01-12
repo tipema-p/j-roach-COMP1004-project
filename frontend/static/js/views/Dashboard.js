@@ -20,7 +20,22 @@ export default class extends AbstractView{
             <a href="/posts" data-link>View Recent Posts</a>.
         </p>
 
-
+        <div class="container text-center">
+            <div class="row align-items-start">
+                <div class="col">
+                One of four columns
+                </div>
+                <div class="col">
+                One of four columns
+                </div>
+                <div class="col">
+                One of four columns
+                </div>
+                <div class="col">
+                One of four columns
+                </div>
+            </div>
+        </div>
         `;
     }
 }
