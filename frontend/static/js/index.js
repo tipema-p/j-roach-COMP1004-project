@@ -1,6 +1,7 @@
 import Dashboard from "./views/Dashboard.js";
 import Posts from "./views/Posts.js";
 import PostView from "./views/PostView.js";
+import Calculator from "./views/Calculator.js";
 import Settings from "./views/Settings.js";
 
 const pathToRegex = path => new RegExp("^" + path.replace(/\//g, "\\/").replace(/:\w+/g, "(.+)") + "$");
@@ -35,6 +36,7 @@ const router = async () =>{
         { path: "/posts", view: Posts },
         { path: "/posts/:id", view: PostView },
         { path: "/settings", view: Settings },
+        { path: "/calculator", view: Calculator },
     ]; 
 
     //Test eachroute for potential match
