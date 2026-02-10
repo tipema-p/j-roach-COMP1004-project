@@ -14,9 +14,7 @@ export default class extends AbstractView{
             margin-bottom: 50px;
         ">Welcome to the posts page</p>
 
-        <p>
-            <a href="/posts/2" data-link>View the other posts page</a>.
-        </p>
+        
 
         <div class="accordion" id="accordionExample" style="
                 margin-left: 150px;
@@ -60,6 +58,11 @@ export default class extends AbstractView{
             </div>
             </div>
 
+        <p> </p>
+
+        <p>
+            <a href="/posts/2" data-link>View the other posts page</a>.
+        </p>
 
         `;
     }

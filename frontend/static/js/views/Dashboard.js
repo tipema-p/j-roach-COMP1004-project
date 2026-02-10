@@ -10,15 +10,22 @@ export default class extends AbstractView{
         return `
         <h1 style="
             margin-bottom: 50px;
-        ">Work in progress</h1>
+        "><u>How to reduce your spending as a Student</u></h1>
+
+        <p style="
+            margin-bottom: 25px;
+        ">The goal of this website is to help students, or anyone, who wishes to improve on their spending, by reducing their current weekly spending and improving their overall money managment.</p>
+
+        <p style="
+            margin-bottom: 25px;
+        ">Within this webpage, there will be many information from articles on how to reduce your overall spending, and some useful tips regarding how to spend your money.</p>
+
 
         <p style="
             margin-bottom: 50px;
-        ">text paragraph</p>
+        ">There is also a Money Spending Tracker within this webpage, which you are free to use to calculate how much you have spent this week, as well as how much you may be spending on subscriptions. </p>
 
-        <p>
-            <a href="/posts" data-link>View Recent Posts</a>.
-        </p>
+       
 
         <div class="container text-center">
             <div class="row align-items-start">
@@ -26,7 +33,13 @@ export default class extends AbstractView{
                 One of four columns
                 </div>
                 <div class="col">
-                One of four columns
+                 <p>
+                    See all of the recent articles added to our website!
+                 </p>
+                
+                <p>
+                    <a href="/posts" data-link>View Recent Posts</a>.
+                 </p>
                 </div>
                 <div class="col">
                 One of four columns
