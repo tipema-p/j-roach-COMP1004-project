@@ -12,7 +12,7 @@ export default class extends AbstractView{
             margin-bottom: 50px;
         "><u>How to reduce your spending as a Student</u></h1>
 
-        <p style="
+        <p class="lead" style="
             margin-bottom: 25px;
         ">The goal of this website is to help students, or anyone, who wishes to improve on their spending, by reducing their current weekly spending and improving their overall money managment.</p>
 
