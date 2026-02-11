@@ -9,6 +9,23 @@ body {
  color: black;
  transition: 0.5s;
  }
+ #navbar {
+ background-color: lightgray;
+ color: black;
+ transition: 0.5s;
+ }
+
+ #offcanvasNavbar {
+ background-color: lightgray;
+ color: black;
+ transition: 0.5s;
+ }
+ 
+ .dropdown-content {
+ background-color: lightgray;
+ color: black;
+ transition: 0.5s;
+ }
 
  /* Dark mode styles */
  body.dark-mode {
@@ -21,3 +38,21 @@ body {
  color: white;
  transition: 0.5s;
 }
+
+ body.dark-mode #navbar {
+ background-color: #555;
+ color: white;
+ transition: 0.5s;
+ }
+
+ body.dark-mode #offcanvasNavbar{
+ background-color: #555;
+ color: white;
+ transition: 0.5s;
+ }
+
+ body.dark-mode .dropdown-content{
+ background-color: #555;
+ color: white;
+ transition: 0.5s;
+ }
