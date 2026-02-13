@@ -4,11 +4,13 @@ body {
  color: black;
  transition: 0.5s;
  }
+ 
  button {
  background-color: lightgray;
  color: black;
  transition: 0.5s;
  }
+
  #navbar {
  background-color: lightgray;
  color: black;
@@ -21,6 +23,11 @@ body {
  transition: 0.5s;
  }
  
+ .nav-link {
+ background-color: lightgray;
+ color: black;
+ transition: 0.5s;
+ }
  .dropdown-toggle {
  background-color: lightgray;
  color: black;
@@ -58,6 +65,12 @@ body {
  }
 
  body.dark-mode #offcanvasNavbar{
+ background-color: #555;
+ color: white;
+ transition: 0.5s;
+ }
+
+ body.dark-mode .nav-link {
  background-color: #555;
  color: white;
  transition: 0.5s;
