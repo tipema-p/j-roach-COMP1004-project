@@ -21,7 +21,19 @@ body {
  transition: 0.5s;
  }
  
- .dropdown-content {
+ .dropdown-toggle {
+ background-color: lightgray;
+ color: black;
+ transition: 0.5s;
+ }
+
+ .dropdown-menu {
+ background-color: lightgray;
+ color: black;
+ transition: 0.5s;
+ }
+
+ .dropdown-item {
  background-color: lightgray;
  color: black;
  transition: 0.5s;
@@ -51,7 +63,19 @@ body {
  transition: 0.5s;
  }
 
- body.dark-mode .dropdown-content{
+ body.dark-mode .dropdown-toggle{
+ background-color: #555;
+ color: white;
+ transition: 0.5s;
+ }
+
+ body.dark-mode .dropdown-menu{
+ background-color: #555;
+ color: white;
+ transition: 0.5s;
+ }
+
+ body.dark-mode .dropdown-item{
  background-color: #555;
  color: white;
  transition: 0.5s;
