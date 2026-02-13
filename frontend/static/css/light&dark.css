@@ -46,6 +46,18 @@ body {
  transition: 0.5s;
  }
 
+ .accordion-item {
+ background-color: lightgray;
+ color: black;
+ transition: 0.5s;
+ }
+
+ .accordion-body {
+ background-color: lightgray;
+ color: black;
+ transition: 0.5s;
+ }
+
  /* Dark mode styles */
  body.dark-mode {
  background-color: #333;
@@ -89,6 +101,18 @@ body {
  }
 
  body.dark-mode .dropdown-item{
+ background-color: #555;
+ color: white;
+ transition: 0.5s;
+ }
+
+  body.dark-mode .accordion-body{
+ background-color: #555;
+ color: white;
+ transition: 0.5s;
+ }
+
+   body.dark-mode .accordion-item{
  background-color: #555;
  color: white;
  transition: 0.5s;
