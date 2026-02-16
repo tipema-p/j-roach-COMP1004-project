@@ -61,58 +61,11 @@
 
 
 
- <table class ="budget-tracker">
-  <thead>
-      <tr>  <!--Table Headers -->
-        <th>Date</th>
-        <th>Description</th>
-        <th>Type</th>
-        <th>Amount</th>
-        <th></th>
-      </tr>
-  </thead>
-  <tbody class="entries">
-    <tr>
-      <td>
-        <input class="input input-date" type="date">
-      </td>
-      <td>                                                           <!--Use a placeholder to give users a hint of what to add -->
-        <input class="input input-description" type="text" placeholder="Add a Description (Subscription, Food Shopping etc)">
-      </td>
-      <td>
-        <select class="input input-type">
-          <option value="Income">Income</option>
-          <option value="Expense">Expense</option>
-        </select> <!--Give the user a dropdown to choose whether what they add to the table with add or subtract from the total -->
-      </td>   <!-- e.g. Income of wages, but expense of food shopping -->
-      <td>
-        <input type="number" class="input input-amount">
-      </td>
-      <td>            <!--Use a HTML entity to make a cross for the delete button -->
-        <button type="button" class="delete-entry">&#10005;</button>
-      </td>
-    </tr>
-  </tbody>
-  <tbody>
-    <tr>
-      <td colspan="5" class="controls">
-        <button type="button" class="new-entry">New Entry</button>
-      </td>   <!--Will allow the user to add more data when the button is pressed -->
-    </tr>
-  </tbody>
-  <tfoot>
-    <tr>
-      <td colspan="5" class="summary">
-        <strong>Total:</strong>
-        <span class="total">£0.00</span>
-      </td>  <!--Displays the total ammount of money being spent -->
-    </tr>
-  </tfoot>
- </table>
+ 
 
     
   <script type="module" src="/static/js/index.js"></script>
-  <script type="module" src="/static/js/main.js"></script>
+  
 
 
 

@@ -1,4 +1,9 @@
 import AbstractView from "./AbstractView.js";
+import BudgetTracker from "./BudgetTracker.js";
+
+//new BudgetTracker("#app");
+
+
 
 export default class extends AbstractView{
     constructor(params) {
@@ -20,4 +25,6 @@ export default class extends AbstractView{
 
         `;
     }
+
+     
 }
