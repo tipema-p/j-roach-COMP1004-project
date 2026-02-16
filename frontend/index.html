@@ -9,7 +9,7 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="/static/css/index.css">
     <link rel="stylesheet" href="/static/css/light&dark.css">
-   
+    <link rel="stylesheet" href="/static/css/calculator.css">
    
   </head>
 <body>
@@ -61,7 +61,43 @@
 
 
 
+ <table class ="budget-tracker">
+  <thead>
+      <tr>  <!--Table Headers -->
+        <th>Date</th>
+        <th>Description</th>
+        <th>Type</th>
+        <th>Amount</th>
+        <th></th>
+      </tr>
+  </thead>
+  <tbody class="entries">
+    <tr>
+      <td>
+        <input class="input input-date" type="date">
+      </td>
+      <td>                                                           <!--Use a placeholder to give users a hint of what to add -->
+        <input class="input input-description" type="text" placeholder="Add a Description (Subscription, Food Shopping etc)">
+      </td>
+      <td>
+        <select class="input input-type">
+          <option value="Income">Income</option>
+          <option value="Expense">Expense</option>
+        </select> <!--Give the user a dropdown to choose whether what they add to the table with add or subtract from the total -->
+      </td>   <!-- e.g. Income of wages, but expense of food shopping -->
+      <td>
+        <input type="number" class="input input-amount">
+      </td>
+      <td>            <!--Use a HTML entity to make a cross for the delete button -->
+        <button type="button" class="delete-entry">&#10005;</button>
+      </td>
+    </tr>
+  </tbody>
+ </table>
+
+    
   <script type="module" src="/static/js/index.js"></script>
+  <script type="module" src="/static/js/main.js"></script>
 
 
 
