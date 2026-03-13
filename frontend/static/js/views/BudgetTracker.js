@@ -135,6 +135,7 @@ export default class BudgetTracker {
     }
 
     onDeleteEnrtyBtsClick(e){
-        console.log("entry deleted");
+        e.target.closest("tr").remove();
+        this.save();
     }
 }
