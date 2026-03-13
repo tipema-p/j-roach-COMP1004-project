@@ -69,8 +69,17 @@ export default class BudgetTracker {
         `;
     }
 
-    load(){
+    load(){ //function to load data from local host when the webpage starts, '||' means 'or'
+        const entries = JSON.parse(localStorage.getItem("budget-tracker-entries") || "[]" );
 
+        //console.log(entries)
+        //check if local storage is finding the array
+
+        for (const entry of entries){
+            this.addEntry(entry);     
+        }
+
+        this.updateSummary();
     }
 
     updateSummary(){
@@ -81,8 +90,14 @@ export default class BudgetTracker {
 
     }
 
-    addEntry(entry = {}){
+    addEntry(entry = {}){   //adds the entry to the local storage
+        this.root.querySelector(".entries").insertAdjacentHTML("beforeend", BudgetTracker.entryHtml());
 
+        const row = this.root.querySelector(".entries tr:last-of-type"); 
+        //injects the data into the html by picking the last added row (or newest data to be added)
+
+        row.querySelector(".input-date").value = entry.date || new Date().toISOString().replace(/T.*/, "")
+        //if no date is chosen, then the date value defaults to the current date from when adding the new row
     }
 
     getEntryRows(){
@@ -90,6 +105,7 @@ export default class BudgetTracker {
     }
 
     onNewEntryBtnClick(){
+        this.addEntry(); //saves the new inputted data into local storage by calling an above function
         
     }
 
