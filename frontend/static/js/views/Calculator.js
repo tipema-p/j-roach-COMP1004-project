@@ -1,7 +1,7 @@
 import AbstractView from "./AbstractView.js";
-import BudgetTracker from "../BudgetTracker.js";
+import BudgetTracker from "./BudgetTracker.js";
 
-//new BudgetTracker("#app");
+//new BudgetTracker("#track");
 
 
 

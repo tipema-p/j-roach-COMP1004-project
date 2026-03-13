@@ -3,7 +3,7 @@ import Posts from "./views/Posts.js";
 import PostView from "./views/PostView.js";
 import Calculator from "./views/Calculator.js";
 import Settings from "./views/Settings.js";
-import BudgetTracker from "./BudgetTracker.js";
+import BudgetTracker from "./views/BudgetTracker.js";
 
 const pathToRegex = path => new RegExp("^" + path.replace(/\//g, "\\/").replace(/:\w+/g, "(.+)") + "$");
 
