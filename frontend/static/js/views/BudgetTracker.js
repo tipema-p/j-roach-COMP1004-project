@@ -82,8 +82,22 @@ export default class BudgetTracker {
         this.updateSummary();
     }
 
-    updateSummary(){
+    updateSummary(){  //'.reduce' - takes teh array, and reduces it down to a single value
+        const total = this.getEntryRows().reduce((total, row) => {
+            const amount = row.querySelector(".input-amount").value;
+            const isExpense = row.querySelector(".input-type").value === "expense"; 
+            const modifier = isExpense ? -1 : 1; //if the row is an expense, value = -1, if not, then value = 1
+            //decides if the row will add to the total or subtract from it
+            return total + (amount * modifier); //makes added value either a positive or negative number
+        }, 0);
+        //starting total = 0
 
+        const totalFormatted = new Intl.NumberFormat("en-GB", {
+        style: 'currency',
+        currency: 'GBP' //formats the total to be represented in British Pounds (£) format
+        }).format(total);
+
+        this.root.querySelector(".total").textContent = totalFormatted; //updates the text to be the calculated total
     }
 
     save(){ //.map allows the code to take each entry rows and convert it to something else (e.g., a format that can be used for JSON files)
@@ -135,7 +149,7 @@ export default class BudgetTracker {
     }
 
     onDeleteEnrtyBtsClick(e){
-        e.target.closest("tr").remove();
-        this.save();
+        e.target.closest("tr").remove();  //finds the "parent row", essentially being the same row that the delete button is associated with
+        this.save(); //saves the changes to local storage
     }
 }
