@@ -96,8 +96,15 @@ export default class BudgetTracker {
         const row = this.root.querySelector(".entries tr:last-of-type"); 
         //injects the data into the html by picking the last added row (or newest data to be added)
 
-        row.querySelector(".input-date").value = entry.date || new Date().toISOString().replace(/T.*/, "")
+        row.querySelector(".input-date").value = entry.date || new Date().toISOString().replace(/T.*/, "");
         //if no date is chosen, then the date value defaults to the current date from when adding the new row
+        row.querySelector(".input-description").value = entry.description || "";  //defaults to an empty string
+        row.querySelector(".input-type").value = entry.type || "income"; //defaults the dropdown to "income" 
+        row.querySelector(".input-amount").value = entry.amount || 0; //defaults the value of the new entry to 0
+
+        row.querySelector(".delete-entry").addEventListener("click", e => {
+                this.onDeleteEnrtyBtsClick(e);
+        })
     }
 
     getEntryRows(){
@@ -110,6 +117,6 @@ export default class BudgetTracker {
     }
 
     onDeleteEnrtyBtsClick(e){
-
+        console.log("entry deleted");
     }
 }
