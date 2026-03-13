@@ -86,8 +86,21 @@ export default class BudgetTracker {
 
     }
 
-    save(){
+    save(){ //.map allows the code to take each entry rows and convert it to something else (e.g., a format that can be used for JSON files)
+        const data = this.getEntryRows().map(row => {
+            return{
+                date: row.querySelector(".input-date").value,
+                description: row.querySelector(".input-description").value,
+                type: row.querySelector(".input-type").value,
+                amount: parseFloat(row.querySelector(".input-amount").value),  //parseFloat will convert the number to a float number so that the decimals are supported
+            };
+        });
 
+        //console.log(data);
+        // can be used to check if the data is being saved and mapped correctly
+
+        localStorage.setItem("budget-tracker-entries", JSON.stringify(data));
+        this.updateSummary();
     }
 
     addEntry(entry = {}){   //adds the entry to the local storage
@@ -104,11 +117,16 @@ export default class BudgetTracker {
 
         row.querySelector(".delete-entry").addEventListener("click", e => {
                 this.onDeleteEnrtyBtsClick(e);
-        })
+        });
+
+        row.querySelectorAll(".input").forEach(input => {
+            input.addEventListener("change", () => this.save());
+            //whenever input fields value's changes, the save method is called so the changes are commited to local storage
+        });
     }
 
     getEntryRows(){
-
+        return Array.from(this.root.querySelectorAll(".entries tr"));
     }
 
     onNewEntryBtnClick(){
