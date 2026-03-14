@@ -64,6 +64,7 @@ export default class extends AbstractView{
             <a href="/posts/2" data-link>View the other posts page</a>.
         </p>
 
+        <hr>
         `;
     }
 }

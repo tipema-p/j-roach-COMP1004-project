@@ -19,7 +19,8 @@ export default class extends AbstractView{
             margin-bottom: 50px;
         ">proves client-side url parameters are working</p>
 
-
+        <hr>
+        
         `;
     }
 }

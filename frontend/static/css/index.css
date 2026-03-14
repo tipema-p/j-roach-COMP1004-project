@@ -10,3 +10,8 @@ p {
   
   text-align: center;
 }
+
+hr{
+  color: #009578;
+  border-bottom: 2px solid #009578;
+}
