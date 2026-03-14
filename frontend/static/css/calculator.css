@@ -1,6 +1,7 @@
 .budget-tracker {
     border-collapse: collapse;
     min-width: 750px;
+    
 }
 
 .budget-tracker * {
