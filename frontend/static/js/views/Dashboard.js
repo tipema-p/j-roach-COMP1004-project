@@ -23,14 +23,20 @@ export default class extends AbstractView{
 
         <p style="
             margin-bottom: 50px;
-        ">There is also a Money Spending Tracker within this webpage, which you are free to use to calculate how much you have spent this week, as well as how much you may be spending on subscriptions. </p>
+        ">The Money Spending Tracker will always be accessible on every page towards the bottom, but you can change the top half of the webpage by either clicking the blue links below or by choosing a page through the Nav Bar on the top left</p>
 
        
 
         <div class="container text-center">
             <div class="row align-items-start">
                 <div class="col">
-                One of four columns
+                 <p>
+                    Would you rather have a page thats more dedicated to the calculator?
+                 </p>
+                
+                <p>
+                    <a href="/calculator" data-link>Click here</a>.
+                 </p>
                 </div>
                 <div class="col">
                  <p>

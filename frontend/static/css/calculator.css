@@ -49,6 +49,7 @@ input:focus {
     cursor: pointer;
 }
 
+
 .delete-entry:hover {
     background-color: rgba(255, 0, 0, 0.1);
 }
