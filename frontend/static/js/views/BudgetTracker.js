@@ -82,7 +82,7 @@ export default class BudgetTracker {
         this.updateSummary();
     }
 
-    updateSummary(){  //'.reduce' - takes teh array, and reduces it down to a single value
+    updateSummary(){  //'.reduce' - takes the array, and reduces it down to a single value
         const total = this.getEntryRows().reduce((total, row) => {
             const amount = row.querySelector(".input-amount").value;
             const isExpense = row.querySelector(".input-type").value === "expense"; 
@@ -152,4 +152,11 @@ export default class BudgetTracker {
         e.target.closest("tr").remove();  //finds the "parent row", essentially being the same row that the delete button is associated with
         this.save(); //saves the changes to local storage
     }
+
+
+    
+
 }
+
+
+
