@@ -112,7 +112,7 @@ export default class BudgetTracker {
 
         //console.log(data);
         // can be used to check if the data is being saved and mapped correctly
-
+        
         localStorage.setItem("budget-tracker-entries", JSON.stringify(data));
         this.updateSummary();
     }

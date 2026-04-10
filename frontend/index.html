@@ -15,6 +15,7 @@
   </head>
 <body> 
   <script src="https://cdn.jsdelivr.net/npm/json2csv"></script>
+  <!--Calls a library that helps with uploading files from a html webpage to a flatfile (could be discontinued though)-->
 
     <nav class="navbar">
       <div class="container-fluid">
@@ -66,27 +67,13 @@
 
 
  
-
+    <div id="track"></div>
  
-  <div class="row align-items-center">
-    <div class="col">
-       <div id="track"></div>
-    </div>
-    <div class="col">
-      One of three columns
-
-      <script>
-         console.log(localStorage.getItem("budget-tracker-entries"))
-
-         const csvData = json2csv.parse(localStorage.getItem("budget-tracker-entries"))
-
-         console.log(csvData)
-      </script>
-
-
-    </div>
-  </div>
-
+  <script>
+    const csvData = JSON.parse(localStorage.getItem("budget-tracker-entries") || "[]" )
+    
+    console.log(csvData)
+  </script>
  
 
     
