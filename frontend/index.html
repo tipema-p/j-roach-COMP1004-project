@@ -70,9 +70,18 @@
     <div id="track"></div>
  
   <script>
-    const csvData = JSON.parse(localStorage.getItem("budget-tracker-entries") || "[]" )
+
     
+
+    const csvData = JSON.parse(localStorage.getItem("budget-tracker-entries") || "[]" )
+
     console.log(csvData)
+
+    
+
+    for (let i = 0; i < csvData.length; i++){
+    console.log(csvData[i])
+    }
   </script>
  
 
