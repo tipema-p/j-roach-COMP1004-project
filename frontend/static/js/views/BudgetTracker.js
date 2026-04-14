@@ -6,6 +6,9 @@ export default class BudgetTracker {
         this.root.querySelector(".new-entry").addEventListener("click", () =>{
             this.onNewEntryBtnClick();
         });
+        this.root.querySelector(".save-data").addEventListener("click", () =>{
+            this.onSaveBtnClick();
+        });
 
         //load initial data from local storage
         this.load()
@@ -41,6 +44,7 @@ export default class BudgetTracker {
             </tr>
         </tfoot>
         </table>
+        <button type="button" class="save-data">Save</button>
     `;
     }
 
@@ -110,11 +114,12 @@ export default class BudgetTracker {
             };
         });
 
-        //console.log(data);
+        console.log(data);
         // can be used to check if the data is being saved and mapped correctly
         
         localStorage.setItem("budget-tracker-entries", JSON.stringify(data));
         this.updateSummary();
+        
     }
 
     addEntry(entry = {}){   //adds the entry to the local storage
@@ -152,9 +157,13 @@ export default class BudgetTracker {
         e.target.closest("tr").remove();  //finds the "parent row", essentially being the same row that the delete button is associated with
         this.save(); //saves the changes to local storage
     }
-
+    
+    onSaveBtnClick(){
+        this.save();
+    }
 
     
+
 
 }
 

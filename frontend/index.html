@@ -58,6 +58,7 @@
       </div>
     </nav>
 
+<pre class="json-output"></pre>
 
 
  <div id="app">
@@ -66,22 +67,51 @@
 
 
 
- 
+
+
     <div id="track"></div>
  
-  <script>
+  <button type="button" class="export-csv" onclick="exportToCsv()">Export CSV</button>
+
+ 
+
+    <script type="text/javascript">
 
     
+   function exportToCsv() {
+    const entries = JSON.parse(localStorage.getItem("budget-tracker-entries") || "[]");
 
-    const csvData = JSON.parse(localStorage.getItem("budget-tracker-entries") || "[]" )
-
-    console.log(csvData)
-
-    
-
-    for (let i = 0; i < csvData.length; i++){
-    console.log(csvData[i])
+    if (entries.length === 0) {
+        alert("No data to export.");
+        return;
     }
+
+    // CSV header
+    let csv = "Date,Description,Type,Amount\n";
+
+    // Convert each entry into a CSV row
+    csv += entries.map(e => {
+        return [
+            e.date,
+            `"${e.description.replace(/"/g, '""')}"`, // escape quotes
+            e.type,
+            e.amount
+        ].join(",");
+    }).join("\n");
+
+    // Create downloadable CSV file
+    const encodedUri = "data:text/csv;charset=utf-8," + encodeURIComponent(csv);
+    const link = document.createElement("a");
+    link.setAttribute("href", encodedUri);
+    link.setAttribute("download", "budget_data.csv");
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+}
+
+    
+
+
   </script>
  
 
