@@ -74,39 +74,39 @@
   <button type="button" class="export-csv" onclick="exportToCsv()">Export CSV</button>
 
  
-
+    
     <script type="text/javascript">
 
-    
+    //Function that allows for the data saved to local storage be exported into a csv file, which is also correctly formatted
    function exportToCsv() {
-    const entries = JSON.parse(localStorage.getItem("budget-tracker-entries") || "[]");
-
+    const entries = JSON.parse(localStorage.getItem("budget-tracker-entries") || "[]"); //loads the json file from local storage, if [] is stored, loads an empty array
+      
     if (entries.length === 0) {
         alert("No data to export.");
         return;
-    }
+    } //prevents the user from downloading an empty CSV file
 
-    // CSV header
+    // Define the CSV header Row
     let csv = "Date,Description,Type,Amount\n";
 
-    // Convert each entry into a CSV row
-    csv += entries.map(e => {
+    // Converts each JSON object into a CSV row
+    csv += entries.map(e => { //loops through each entry object
         return [
             e.date,
-            `"${e.description.replace(/"/g, '""')}"`, // escape quotes
+            `"${e.description.replace(/"/g, '""')}"`, // escape quotes, used to make the desription tag readable in csv
             e.type,
             e.amount
         ].join(",");
-    }).join("\n");
+    }).join("\n"); //joins all rows with newlines
 
     // Create downloadable CSV file
-    const encodedUri = "data:text/csv;charset=utf-8," + encodeURIComponent(csv);
+    const encodedUri = "data:text/csv;charset=utf-8," + encodeURIComponent(csv); // Creates a data URI containing the CSV text, and ensures that special characters don't break the URL
     const link = document.createElement("a");
     link.setAttribute("href", encodedUri);
-    link.setAttribute("download", "budget_data.csv");
+    link.setAttribute("download", "budget_data.csv"); //temproarily adds this to the page, as browsers cna only download files when clicking a link
     document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
+    link.click(); //simulates a user cliking a link, so that the download still works with the button instead
+    document.body.removeChild(link); // the link is removed after the download starts
 }
 
     
