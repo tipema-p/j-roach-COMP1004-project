@@ -5,23 +5,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Money Spending Tracker</title>
-    
+    <!--Bootstrap is used for certain css properties and styling within the html-->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="/static/css/index.css">
     <link rel="stylesheet" href="/static/css/light&dark.css">
-    <link rel="stylesheet" href="/static/css/calculator.css">
+    <link rel="stylesheet" href="/static/css/calculator.css"> <!--All the required css links are located here-->
     <link rel="stylesheet" href="/static/css/csvUploadTable.css">
     <script type="module" src="/static/js/index.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script> <!--Link to a js libary, that allows for the uploading of CSV files-->
    
   </head>
 <body> 
   <script src="https://cdn.jsdelivr.net/npm/json2csv"></script>
   <!--Calls a library that helps with uploading files from a html webpage to a flatfile (could be discontinued though)-->
 
-    <nav class="navbar">
+    <nav class="navbar"> <!--A navabr will allow the user to travel to different pages within the SPA-->
       <div class="container-fluid">
-        
+        <!--An offcanvas navbar means that it will appear from the side at the press of a button, instead of the navabr being constantly visible from the top of the page-->
         <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
           <span class="navbar-toggler-icon"></span>
         </button>
@@ -33,19 +33,19 @@
           <div class="offcanvas-body">
             <ul class="navbar-nav justify-content-start flex-grow-1 pe-3">
               <li class="nav-item">
-                <a class="nav-link"  href="/" data-link>Dashboard</a>
+                <a class="nav-link"  href="/" data-link>Dashboard</a> <!--Link to dashboard, aka the main page that the user will start from-->
               </li>
                   <li class="nav-item dropdown">
               <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                 Posts
               </a>
-              <ul class="dropdown-menu">
+              <ul class="dropdown-menu"> <!--Dropdown menu that contains multiple pages related to Posts-->
                 <li><a class="dropdown-item" class="nav-link" data-link href="/posts">Posts</a></li>
                 <li><a class="dropdown-item" class="nav-link" href="/posts/2" data-link>View the other posts page</a></li>
                
               </ul>
               </li>
-              <li class="nav-item">
+              <li class="nav-item"> <!--Link to page dedicated for teh calculator, so that there is nothing else above the calculator-->
                 <a href="/calculator" class="nav-link" data-link>Calculator</a>
               </li>
               <li class="nav-item">
@@ -115,7 +115,7 @@
     <div class="col" style="padding-left: 0px;padding-right: 0px;">
         
     <input type="file" id="csv-File-Input" style="padding-bottom: 15px">
-        <table id="csv-upload-table" class="csv-upload-table"></table>
+        <table id="csv-upload-table" class="csv-upload-table"></table> <!--All ralated functions and code can to this table and input field are in the csvtable.js file in the js folder-->
 
 
     
