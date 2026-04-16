@@ -10,7 +10,9 @@
     <link rel="stylesheet" href="/static/css/index.css">
     <link rel="stylesheet" href="/static/css/light&dark.css">
     <link rel="stylesheet" href="/static/css/calculator.css">
+    <link rel="stylesheet" href="/static/css/csvUploadTable.css">
     <script type="module" src="/static/js/index.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
    
   </head>
 <body> 
@@ -68,7 +70,7 @@
 
 <div class="container">
   <div class="row">
-    <div class="col" style="padding-right: 200px;padding-left: 0px;">
+    <div class="col" style="padding-right: 150px;padding-left: 0px;">
      <div id="track"></div>
  
   <button type="button" class="export-csv" onclick="exportToCsv()">Export CSV</button>
@@ -112,9 +114,9 @@
     </div>
     <div class="col" style="padding-left: 0px;padding-right: 0px;">
         
-    <label for="file">Upload a file</label>
-    <input type="file" id="file-upload" name="file" accept=".csv">
-    <button type="button">Upload</button>
+    <input type="file" id="csv-File-Input" style="padding-bottom: 15px">
+        <table id="csv-upload-table" class="csv-upload-table"></table>
+
 
     
   
@@ -123,15 +125,10 @@
 </div>
 
     
- 
-
-
-
-
-
 
     
-  <script type="module" src="/static/js/index.js"></script>
+  <script type="module" src="/static/js/index.js"></script> <!--Links to all other javascript files, that includes the SPA javascript and the Budget Tracker table javascript-->
+  <script type="module" src="/static/js/csvtable.js"></script> <!--Link to js file that helps with the csv uploading-->
   
 
 
