@@ -16,6 +16,12 @@ export default class BudgetTracker {
 
     static html() {
         return `
+        <h3><u>Budget Tracker</u></h3>
+
+        <p>Use the table below to track your financial data, and see if you have recently been making a profit or losing money</p>
+
+        <p>Press the New Entry button to add a new row to the table, and press the X to the right of the table to delete it</p>
+
         <table class ="budget-tracker">
         <thead>
             <tr>  <!--Table Headers -->

@@ -46,7 +46,7 @@
               </ul>
               </li>
               <li class="nav-item"> <!--Link to page dedicated for teh calculator, so that there is nothing else above the calculator-->
-                <a href="/calculator" class="nav-link" data-link>Calculator</a>
+                <a href="/calculator" class="nav-link" data-link>Dedicated Calculator Page</a>
               </li>
               <li class="nav-item">
                 <a href="/settings" class="nav-link" data-link>Settings</a>
@@ -60,7 +60,7 @@
       </div>
     </nav>
 
-<pre class="json-output"></pre>
+
 
 
 
@@ -75,8 +75,6 @@
  
   <button type="button" class="export-csv" onclick="exportToCsv()">Export CSV</button>
 
- 
-    
     <script type="text/javascript">
 
     //Function that allows for the data saved to local storage be exported into a csv file, which is also correctly formatted
@@ -111,7 +109,8 @@
     document.body.removeChild(link); // the link is removed after the download starts
 }
   </script>
-    </div>
+</div>
+    
     <div class="col" style="padding-left: 0px;padding-right: 0px;">
         
     <input type="file" id="csv-File-Input" style="padding-bottom: 15px">
@@ -128,7 +127,7 @@
 
     
   <script type="module" src="/static/js/index.js"></script> <!--Links to all other javascript files, that includes the SPA javascript and the Budget Tracker table javascript-->
-  <script type="module" src="/static/js/csvtable.js"></script> <!--Link to js file that helps with the csv uploading-->
+  <script type="module" src="/static/js/JSONandCSV.js"></script> <!--Link to js file that helps with the csv uploading-->
   
 
 

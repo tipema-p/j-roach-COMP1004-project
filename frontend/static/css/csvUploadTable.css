@@ -6,12 +6,14 @@
   font-family: "Quicksand", sans-serif;
   font-weight: bold;
   font-size: 14px;
+  transition: 0.5s;
 }
 
 .csv-upload-table th {
   background: #009578;
   color: #ffffff;
   text-align: left;
+  transition: 0.5s;
 }
 
 .csv-upload-table th,
@@ -21,4 +23,11 @@
 
 .csv-upload-table tr:nth-child(even) {
   background: #eeeeee;
+  transition: 0.5s;
 }
+
+body.dark-mode .csv-upload-table tr:nth-child(even) {
+  background: gray;
+  transition: 0.5s;
+}
+ 

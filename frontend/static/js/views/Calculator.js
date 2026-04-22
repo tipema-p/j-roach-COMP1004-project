@@ -18,7 +18,7 @@ export default class extends AbstractView{
         
         <p style="
             margin-bottom: 50px;
-        ">Use this page if you just want to use the calculator and have no other text above you</p>
+        ">Use this page if you just want to use the calculator and have much less text above you and more psace to add more rows</p>
 
        
       <div id="track">
