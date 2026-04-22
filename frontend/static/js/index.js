@@ -105,6 +105,9 @@ document.getElementById('themeToggle').addEventListener('click', function() {
 
 
 
-
+//calls the budget tracker calculator, and allows it to be outputted on teh webpage
 new BudgetTracker("#track");
 
+//used to allow the user of popovers through bootstrap
+const popoverTriggerList = document.querySelectorAll('[data-bs-toggle="popover"]')
+const popoverList = [...popoverTriggerList].map(popoverTriggerEl => new bootstrap.Popover(popoverTriggerEl))

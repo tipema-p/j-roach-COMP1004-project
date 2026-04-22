@@ -25,6 +25,7 @@
         <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
           <span class="navbar-toggler-icon"></span>
         </button>
+        
         <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
           <div class="offcanvas-header">
             <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Navbar</h5>
@@ -112,9 +113,12 @@
 </div>
     
     <div class="col" style="padding-left: 0px;padding-right: 0px;">
-        
-    <input type="file" id="csv-File-Input" style="padding-bottom: 15px">
-        <table id="csv-upload-table" class="csv-upload-table"></table> <!--All ralated functions and code can to this table and input field are in the csvtable.js file in the js folder-->
+      <h3><u>File Upload</u></h3>
+      <p>Here you can upload a CSV file that will be displayed into a readable table on the webpage</p>
+      <button type="button" class="how-to-format" data-bs-toggle="popover" style="margin-bottom: 10px" data-bs-title="How to format the CSV file" data-bs-content="Please format the CSV file with the following headers and releavnt data underneath: Date, Description, Type, Amount.">How to format the CSV file</button>
+      <!--The button's popover feature is defined in the index.js file-->
+      <input type="file" id="csv-File-Input" style="padding-bottom: 15px">
+          <table id="csv-upload-table" class="csv-upload-table"></table> <!--All ralated functions and code can to this table and input field are in the JSONandCSV.js file in the js folder-->
 
 
     
