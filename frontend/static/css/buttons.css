@@ -1,25 +1,115 @@
+/*The following code is for the Save button, located underneath the budget tracker table, the button allows the user to manually save the data if they so choose, even though the table automatically saves
+This is made with a mix of my own written code, and an example I found, which was originally used for the button mentioned below */
 .save-data{
     background-color: #009578;
-    border-radius: 8px
-    
+    border-radius: 8px;
+    transition:
+        background-color 0.3s ease;
+    position: relative;
+    overflow: hidden;
 }
 
 body.dark-mode .save-data{
     background-color: #009578;
-    border-radius: 8px
+    border-radius: 8px;
+    transition:
+        background-color 0.3s ease;
+    position: relative;
+    overflow: hidden;
     
 }
 
 .save-data:hover{
     background-color: white;
     color: #009578;
-    border-radius: 8px
+    border-radius: 8px;
     
 }
 
 body.dark-mode .save-data:hover{
     background-color: #555;
     color: #009578;
-    border-radius: 8px
+    border-radius: 8px;
    
+}
+
+.save-data::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    background-color:
+        rgba(255, 255, 255, 0.3);
+    transform:
+        translateX(-50%) scaleX(0);
+    transition:
+        transform 0.5s ease-in-out;
+    z-index: 1;
+}
+
+.save-data:hover::after {
+    transform:
+        translateX(-50%) scaleX(1);
+}
+
+/*For the code below, I found an exmaple of it online and then implemented this in my own way, onto the webpage, this is the link: https://www.geeksforgeeks.org/css/how-to-create-download-buttons-using-css/
+It provides a smoother transition when the user hovers over the button, and the colours change depending on wether the body is on light or dark mode
+The code below is for the Export to csv file, that allows the user to download a csv file of the data in the table*/
+.export-csv{
+    
+    padding: 5px 10px;
+    background-color: #009578;
+    border-radius: 5px;
+    text-decoration: none;
+    transition:
+        background-color 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.export-csv:hover {
+    background-color: white;
+    color: #009578;
+}
+
+.export-csv::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    background-color:
+        rgba(255, 255, 255, 0.3);
+    transform:
+        translateX(-50%) scaleX(0);
+    transition:
+        transform 0.5s ease-in-out;
+    z-index: 1;
+}
+
+.export-csv:hover::after {
+    transform:
+        translateX(-50%) scaleX(1);
+}
+
+
+
+body.dark-mode .export-csv{
+    
+    padding: 5px 10px;
+    background-color: #009578;
+    border-radius: 5px;
+    text-decoration: none;
+    transition:
+        background-color 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+body.dark-mode .export-csv:hover {
+    background-color: #555;
+    color: #009578;
 }
