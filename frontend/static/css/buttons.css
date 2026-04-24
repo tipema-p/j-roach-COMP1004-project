@@ -3,6 +3,30 @@
     width: 15px;
 }
 
+/*Code to create a tooltip, so that information can pop uo next to something while the user hovers over it */
+.tooltip {
+  position: relative;
+  display: inline-block;
+  border-bottom: 1px dotted black;
+  cursor: pointer;
+}
+
+.tooltiptext {
+  visibility: hidden;
+  width: 130px;
+  background-color: black;
+  color: #fff;
+  text-align: center;
+  border-radius: 6px;
+  padding: 5px 0;
+  position: absolute;
+  z-index: 1;
+}
+
+.tooltip:hover .tooltiptext {
+  visibility: visible;
+}
+
 /*The following code is for the Save button, located underneath the budget tracker table, the button allows the user to manually save the data if they so choose, even though the table automatically saves
 This is made with a mix of my own written code, and an example I found, which was originally used for the button mentioned below */
 .save-data{

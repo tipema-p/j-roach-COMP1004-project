@@ -50,7 +50,7 @@ export default class BudgetTracker {
             </tr>
         </tfoot>
         </table>
-        <button type="button" class="save-data">Save</button>
+        <button type="button" class="save-data"><i class="fa fa-floppy-disk"></i>Save</button>
     `;
     }
 
