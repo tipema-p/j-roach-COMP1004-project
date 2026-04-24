@@ -1,1 +1,0 @@
-This Folder is where the json file that is exported and imported can be placed, this is just so there is a clear direct path to the JSON file instead of storing it in a different file that has another purpose
