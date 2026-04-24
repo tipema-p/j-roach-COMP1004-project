@@ -1,0 +1,25 @@
+.save-data{
+    background-color: #009578;
+    border-radius: 8px
+    
+}
+
+body.dark-mode .save-data{
+    background-color: #009578;
+    border-radius: 8px
+    
+}
+
+.save-data:hover{
+    background-color: white;
+    color: #009578;
+    border-radius: 8px
+    
+}
+
+body.dark-mode .save-data:hover{
+    background-color: #555;
+    color: #009578;
+    border-radius: 8px
+   
+}
