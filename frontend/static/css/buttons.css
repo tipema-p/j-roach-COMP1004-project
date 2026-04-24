@@ -1,3 +1,8 @@
+.fa {   /*Defining the size of the icons from the font awesome library */
+    height: 15px;
+    width: 15px;
+}
+
 /*The following code is for the Save button, located underneath the budget tracker table, the button allows the user to manually save the data if they so choose, even though the table automatically saves
 This is made with a mix of my own written code, and an example I found, which was originally used for the button mentioned below */
 .save-data{

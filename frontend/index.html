@@ -14,7 +14,7 @@
     <link rel="stylesheet" href="/static/css/csvUploadTable.css"> <!--This is where the CSS for the file upload table is kept-->
     <link rel="stylesheet" href="/static/css/buttons.css"> <!--This is where most of the css for the buttons will be kept-->
     <script type="module" src="/static/js/index.js"></script> <!--Same link as the one at the bottom, links to all of the other js files located in the views folder-->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"> <!--Link to a library that includes fonts and icons to use-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"> <!--Link to a library that includes fonts and icons to use-->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script> <!--Link to a js libary, that allows for the uploading of CSV files-->
    
   </head>
@@ -76,7 +76,7 @@
   <div class="row">
     <div class="col" style="padding-right: 150px;padding-left: 0px;">
      <div id="track"></div>
- 
+                                                                  <!--The <i> tag is where the all is located to call one of the icons form the font awesome library-->
   <button type="button"  class="export-csv" onclick="exportToCsv()"><i class="fa fa-download"></i>Export CSV</button>
 
     <script type="text/javascript">
@@ -118,7 +118,7 @@
     <div class="col" style="padding-left: 0px;padding-right: 0px;">
       <h3><u>File Upload</u></h3>
       <p>Here you can upload a CSV file that will be displayed into a readable table on the webpage</p>
-      <button type="button" class="how-to-format" data-bs-toggle="popover" style="margin-bottom: 10px" data-bs-title="How to format the CSV file" data-bs-content="Please format the CSV file with the following headers and releavnt data underneath: Date, Description, Type, Amount.">How to format the CSV file</button>
+      <button type="button" class="how-to-format" data-bs-toggle="popover" style="margin-bottom: 10px" data-bs-title="How to format the CSV file" data-bs-content="Please format the CSV file with the following headers and releavnt data underneath: Date, Description, Type, Amount."><i class="fa fa-hand-pointer"></i>How to format the CSV file</button>
       <!--The button's popover feature is defined in the index.js file-->
       <input type="file" id="csv-File-Input" style="padding-bottom: 15px">
           <table id="csv-upload-table" class="csv-upload-table"></table> <!--All ralated functions and code can to this table and input field are in the JSONandCSV.js file in the js folder-->
