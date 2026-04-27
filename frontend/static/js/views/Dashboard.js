@@ -53,7 +53,7 @@ export default class extends AbstractView{
                  </p>
                 
                 <p>
-                    <a href="/posts" data-link>View Recent Posts</a>.
+                    <a href="/posts" data-link>View our Recent Posts</a>.
                  </p>
                 </div>
                 <div class="col">
