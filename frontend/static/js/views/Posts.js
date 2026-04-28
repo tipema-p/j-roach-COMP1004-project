@@ -23,7 +23,7 @@ export default class extends AbstractView{
             <div class="accordion-item">
                 <h2 class="accordion-header">
                 <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
-                    Reports from the 2025 National Student Money Survey
+                    <strong>Reports from the 2025 National Student Money Survey</strong>
                 </button>
                 </h2>
                 <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
@@ -31,18 +31,21 @@ export default class extends AbstractView{
                     For the past 13 years, there has been a National Student Money Survey that is released by an organisation called <strong>Save the Student</strong> (STS), 
                     which is an organisation dedicated to providing infomation about University life, Student Finance and the cost of univeristy, as well as providing additional information,
                     such as the best student bank accounts and how to budget at university. Their most recent survey from 2025 provided a much needed insight on how current Univeristy Students
-                    feel towards their budgeting, especially as this is the first academic year in almost a decade to increase the cost of tuition fees. some of the key findings from this survey are:
+                    feel towards their budgeting, especially as this is the first academic year in almost a decade to increase the cost of tuition fees. Some of the key findings from this survey are:
                     
                     <ul>
-                        <li>Surveyed students spend an average of £1,142 per month</li>
+                    <br>
+                        <li>Surveyed students spend an average of £1,142 per month.</li>
                         <li>On average, the Maintenance Loan falls short of covering living costs by £502 per month.</li>
                         <li>Over 61% of students skip meals at least some of the time to save money.</li>
                         <li>Of those surveyed, 10% used a food bank in the 2024/25 academic year.</li>
-                        <li>The average parental contribution has dropped to £146 per month, by comparision, last year the average was £171</li>
+                        <li>The average parental contribution has dropped to £146 per month, by comparision, last year the average was £171.</li>
                         <li>41% have considered dropping out of university due to money-related issues.</li>
                     </ul>
+                    It was reported that 93% of Students that took the survey said that they budget, but many of those people were not given the right amount of financial education,
+                    as 50% say it is not easy to get advice from their University, while 71% wish they'd also had better financial education. This survey is a prime example of how financial education
+                    can go a long way, especially for University Students.
                     <br>
-
                     <br>Reference: https://www.savethestudent.org/money/surveys/student-money-survey-2025-results.html
                 </div>
                 </div>
@@ -50,13 +53,25 @@ export default class extends AbstractView{
             <div class="accordion-item">
                 <h2 class="accordion-header">
                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
-                    Accordion Item #2
+                    <strong>Student Voices on cost of living 2022-2023</strong>
                 </button>
-                </h2>
+                </h2> 
                 <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
                 <div class="accordion-body">
-                    <strong>This is the second item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
-                </div>
+                Within this article, 25 students from universities across England wherer interviewed to help gain a better understanding of the challenges from the rising cost of living.
+                Some quotes from the interview really caught our attention:
+                <ul>
+                    <br>
+                    <li>"The main thing is the bills. I've just noticed that they've skyrocketed, and they've exceeded what I've budgeted for." - <strong>Zahra, aged 22</strong></li>
+                    <li>"When it was really cold, instead of putting the heating on I just [went] to the library...that I knew was hot, just to stay there." - <strong>Ryan, aged 18</strong></li>
+                    <li>"The cost of living crisis makes me really scared for the future. I have these...mental spirals of worrying about what [I'm] going to do after uni." - <strong>David, aged 34</strong></li>
+                </ul>
+                <br>
+                Because of the rise of the cost of living, many University students are affected with how much they can spend on their essenstials such as food and their bills, which also ends up
+                affecting other aspects of their life such as their social-life and mental health. As much as the cost of living isn't their fault, it is still importantn to think about budgeting
+                and saving money where you can, as prices in the UK only seem to be rising each year.
+
+                <br>Reference: https://www.ons.gov.uk/peoplepopulationandcommunity/educationandchildcare/articles/studentvoicesexperiencesoftherisingcostofliving/2023-09-06
                 </div>
             </div>
             <div class="accordion-item">

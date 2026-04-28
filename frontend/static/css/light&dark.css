@@ -46,17 +46,25 @@ body {
  transition: 0.5s;
  }
 
- .accordion-item {
- background-color: lightgray;
- color: black;
- transition: 0.5s;
- }
-
  .accordion-body {
  background-color: lightgray;
  color: black;
- transition: 0.5s;
+ transition: 0.5s; 
  }
+
+ .accordion-button{
+  background-color: #009578;
+  transition: 0.5s;
+ }
+    /*These two variables below are used to fix an issue, where when the accordian button was pressed, it would for some reason turn blue and could not be changed by simply changing the background colour */
+.accordion-button:not(.collapsed) {
+      background-color: #009578 !important; /*!important forces the rule to override any other confilcitng declarations */
+      color: inherit;
+    }
+
+button.accordion-button:focus{
+      box-shadow: inherit;
+}
 
  /* Dark mode styles */
  body.dark-mode {
@@ -112,8 +120,8 @@ body {
  transition: 0.5s;
  }
 
-   body.dark-mode .accordion-item{
- background-color: #555;
- color: white;
- transition: 0.5s;
+ body.dark-mode .accordion-button{
+  background-color: #009578;
+  color: white;
+  transition: 0.5s;
  }
