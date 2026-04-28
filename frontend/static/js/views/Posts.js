@@ -46,7 +46,7 @@ export default class extends AbstractView{
                     as 50% say it is not easy to get advice from their University, while 71% wish they'd also had better financial education. This survey is a prime example of how financial education
                     can go a long way, especially for University Students.
                     <br>
-                    <br>Reference: https://www.savethestudent.org/money/surveys/student-money-survey-2025-results.html
+                    <br>Reference: https://www.savethestudent.org/money/surveys/student-money-survey-2025-results.html - Jake Butler in Student Money Surveys
                 </div>
                 </div>
             </div>
@@ -72,7 +72,7 @@ export default class extends AbstractView{
                 affecting other aspects of their life such as their social-life and mental health. As much as the cost of living isn't their fault, it is still importantn to think about budgeting
                 and saving money where you can, as prices in the UK only seem to be rising each year.
                 <br>
-                <br>Reference: https://www.ons.gov.uk/peoplepopulationandcommunity/educationandchildcare/articles/studentvoicesexperiencesoftherisingcostofliving/2023-09-06
+                <br>Reference: https://www.ons.gov.uk/peoplepopulationandcommunity/educationandchildcare/articles/studentvoicesexperiencesoftherisingcostofliving/2023-09-06 - Hayley Swain
                 </div>
             </div>
             <div class="accordion-item">
@@ -97,7 +97,6 @@ export default class extends AbstractView{
                     <li>Have enough money to afford any travel spending e.g., Train back home or Buses around the University</li>
                     <li>Avoid taking on credit-card debt or reaching overdraft on your banking account</li>
                 </ul>
-
 
                 <br> Reference: http://educationhub.blog.gov.uk/2025/11/what-the-budget-means-for-young-people/
                 </div>
