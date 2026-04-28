@@ -68,6 +68,14 @@ button.accordion-button:focus{
       box-shadow: inherit;
 }
 
+.card-body{
+  outline: auto;
+  outline-color: #009578;
+  color: black;
+  background-color: white;
+  transition: 0.5s;
+}
+
  /* Dark mode styles */
  body.dark-mode {
  background-color: #333;
@@ -129,3 +137,11 @@ button.accordion-button:focus{
   outline-color: white;
   transition: 0.5s;
  }
+
+ body.dark-mode .card-body{
+  outline: auto;
+  outline-color: #009578;
+  color: white;
+  background-color: #555;
+  transition: 0.5s;
+}
