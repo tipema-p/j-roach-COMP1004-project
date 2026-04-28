@@ -66,23 +66,40 @@ export default class extends AbstractView{
                     <li>"When it was really cold, instead of putting the heating on I just [went] to the library...that I knew was hot, just to stay there." - <strong>Ryan, aged 18</strong></li>
                     <li>"The cost of living crisis makes me really scared for the future. I have these...mental spirals of worrying about what [I'm] going to do after uni." - <strong>David, aged 34</strong></li>
                 </ul>
+                
                 <br>
                 Because of the rise of the cost of living, many University students are affected with how much they can spend on their essenstials such as food and their bills, which also ends up
                 affecting other aspects of their life such as their social-life and mental health. As much as the cost of living isn't their fault, it is still importantn to think about budgeting
                 and saving money where you can, as prices in the UK only seem to be rising each year.
-
+                <br>
                 <br>Reference: https://www.ons.gov.uk/peoplepopulationandcommunity/educationandchildcare/articles/studentvoicesexperiencesoftherisingcostofliving/2023-09-06
                 </div>
             </div>
             <div class="accordion-item">
                 <h2 class="accordion-header">
                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
-                    Accordion Item #3
+                    <strong>What the Budget means for young people - The Education Hub, Nov 2025</strong>
                 </button>
                 </h2>
                 <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
                 <div class="accordion-body">
-                    <strong>This is the third item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+                More recently, the government have announced that if you're from a low-income family and studying certain subjects full-time at university, from 2028/2029, you will be able to
+                get a maintenance grant, which you don't have to pay back. This is being issued to help break down finnancial barriers so that students can access the opportunities higher education offers.
+                <br><br>
+                The amount you will recieve will depend on your household's income. For example, if household income is  £25,000 or less a year, then you could get up to <strong>£1,000 a year</strong>
+                for your first and second year of study, or if your family's household income is between £25,000 and £30,000, you'll get between <strong>£500 and £1,000</strong>.
+                The rates will lower to £750 to £375 for your third year of study, but all of this money is up to you on how to spend it, without the need to pay it back. This money could go on
+                to help with many things, such as:
+
+                <ul>
+                <br>
+                    <li>Maintain a stable food shopping budget without needing to cut food out from the list</li>
+                    <li>Have enough money to afford any travel spending e.g., Train back home or Buses around the University</li>
+                    <li>Avoid taking on credit-card debt or reaching overdraft on your banking account</li>
+                </ul>
+
+
+                <br> Reference: http://educationhub.blog.gov.uk/2025/11/what-the-budget-means-for-young-people/
                 </div>
                 </div>
             </div>

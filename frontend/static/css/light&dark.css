@@ -54,6 +54,8 @@ body {
 
  .accordion-button{
   background-color: #009578;
+  outline: auto;
+  outline-color: black;
   transition: 0.5s;
  }
     /*These two variables below are used to fix an issue, where when the accordian button was pressed, it would for some reason turn blue and could not be changed by simply changing the background colour */
@@ -123,5 +125,7 @@ button.accordion-button:focus{
  body.dark-mode .accordion-button{
   background-color: #009578;
   color: white;
+  outline: auto;
+  outline-color: white;
   transition: 0.5s;
  }
