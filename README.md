@@ -1,6 +1,7 @@
 # j-roach-COMP1004-project
 Project repository for COMP 1004
-This project 
+
+This is my COMP 1004 Project, the Budget Tracker, this is where users can caclulate their income and expenditure within the webpage, and can find useful tips and advice on how to improve their moeney management, as well as  find infomration from surveys and interviews conducted in the UK on student budgeting
 
 To start the Webpage and load it, Node.js must be installed, then follow these steps:
 
