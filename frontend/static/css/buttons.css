@@ -127,7 +127,6 @@ The code below is for the Export to csv file, that allows the user to download a
 
 
 body.dark-mode .export-csv{
-    
     padding: 5px 10px;
     background-color: #009578;
     border-radius: 5px;
@@ -142,3 +141,51 @@ body.dark-mode .export-csv:hover {
     background-color: #555;
     color: #009578;
 }
+
+/*CSS for the popover button */
+.btn-popover{
+    outline: auto;
+    outline-color: black;
+    color: black;
+}
+
+.btn-popover:hover{
+    color: #009578;
+    outline-color: #009578;;
+    transition: 0.25s;
+}
+
+body.dark-mode .btn-popover{
+    color: white;
+}
+
+body.dark-mode .btn-popover:hover{
+    color: #009578;
+    outline-color: #009578;;
+    transition: 0.25s;
+}
+
+/*CSS for the actla text that appears for the popover, this is the only way I found I could format it */
+.custom-popover {
+  --bs-popover-max-width: 200px;
+  --bs-popover-border-color: black;
+  --bs-popover-header-bg: #009578;
+  --bs-popover-header-color: black;
+  --bs-popover-body-padding-x: 1rem;
+  --bs-popover-body-padding-y: .5rem;
+  --bs-popover-body-color: black;
+  background: white;
+}
+
+body.dark-mode .custom-popover {
+  --bs-popover-max-width: 200px;
+  --bs-popover-border-color: white;
+  --bs-popover-header-bg: #009578;
+  --bs-popover-header-color: white;
+  --bs-popover-body-padding-x: 1rem;
+  --bs-popover-body-padding-y: .5rem;
+  --bs-popover-body-color: white;
+  background: #555;
+}
+
+

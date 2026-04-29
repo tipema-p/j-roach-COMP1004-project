@@ -50,7 +50,7 @@
                
               </ul>
               </li>
-              <li class="nav-item"> <!--Link to page dedicated for teh calculator, so that there is nothing else above the calculator-->
+              <li class="nav-item"> <!--Link to page dedicated for the calculator, so that there is nothing else above the calculator-->
                 <a href="/calculator" class="nav-link" data-link>Dedicated Calculator Page</a>
               </li>
             <!--<li class="nav-item">
@@ -83,7 +83,7 @@ The rest of the webpage that makes the SPA is all async, and the tracker cannot 
                                                                   <!--The <i> tag is where the all is located to call one of the icons form the font awesome library-->
   <button type="button"  class="export-csv" onclick="exportToCsv()"><i class="fa fa-download"></i>Download CSV File<i class="fa-solid fa-file-csv"></i></button>
 
-    <script type="text/javascript">
+    <script type="text/javascript"> //I could not get this code to work in a seperate javascript file, so I have to leave it here on the index page
 
     //Function that allows for the data saved to local storage be exported into a csv file, which is also correctly formatted
    function exportToCsv() {
@@ -122,14 +122,13 @@ The rest of the webpage that makes the SPA is all async, and the tracker cannot 
     <div class="col" style="padding-left: 0px;padding-right: 0px;">
       <h3><u>File Upload</u></h3>
       <p>Here you can upload a CSV file that will be displayed into a readable table on the webpage</p>
-      <button type="button" class="how-to-format" data-bs-toggle="popover" style="margin-bottom: 10px" data-bs-title="How to format the CSV file" data-bs-content="Please format the CSV file with the following headers and releavnt data underneath: Date, Description, Type, Amount."><i class="fa fa-hand-pointer"></i>How to format the CSV file</button>
+      <a tabindex="0" class="btn btn-popover"  data-bs-custom-class="custom-popover" role="button" data-bs-toggle="popover" data-bs-trigger="focus" data-bs-title="How to format the CSV file" data-bs-content="Please format the CSV file with the following headers and releavnt data underneath: Date, Description, Type, Amount."><i class="fa fa-hand-pointer"></i>How to format the CSV file</a>
       <!--The button's popover feature is defined in the index.js file-->
-      <input type="file" id="csv-File-Input" style="padding-bottom: 15px">
+      <!--To make the popover dismiss itself on the next click, it requires another function in js, and to use an <a> element with tabindex instead of a <button> element-->
+      <p></p>
+        <input type="file" id="csv-File-Input" style="padding-bottom: 15px">
           <table id="csv-upload-table" class="csv-upload-table"></table> <!--All ralated functions and code can to this table and input field are in the JSONandCSV.js file in the js folder-->
 
-
-    
-  
     </div>
   </div>
 </div>

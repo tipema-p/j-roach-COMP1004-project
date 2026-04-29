@@ -111,3 +111,7 @@ new BudgetTracker("#track");
 //used to allow the user of popovers through bootstrap
 const popoverTriggerList = document.querySelectorAll('[data-bs-toggle="popover"]')
 const popoverList = [...popoverTriggerList].map(popoverTriggerEl => new bootstrap.Popover(popoverTriggerEl))
+
+const popover = new bootstrap.Popover('.popover-dismiss', {
+  trigger: 'focus'
+}) //Dimisses the popover message on the next click, users don't have to click the button again to get rid of it

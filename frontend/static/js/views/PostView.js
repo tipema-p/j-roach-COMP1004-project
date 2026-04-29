@@ -81,7 +81,7 @@ export default class extends AbstractView{
         </div>
         </div>
 
-
+        <p>Reference for more details: https://capuk.org/news-and-blog/the-ultimate-guide-to-student-budgeting</p>
      
         <hr>
         

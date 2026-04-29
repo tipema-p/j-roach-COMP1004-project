@@ -60,7 +60,7 @@ export default class extends AbstractView{
                 One of four columns
                 </div>
                 <div class="col">
-                One of four columns
+                
                 </div>
             </div>
         </div>
