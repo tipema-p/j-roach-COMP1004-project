@@ -28,7 +28,7 @@ export default class extends AbstractView{
                 </h2>
                 <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
                 <div class="accordion-body">
-                    For the past 13 years, there has been a National Student Money Survey that is released by an organisation called <strong>Save the Student</strong> (STS), 
+                    <p>For the past 13 years, there has been a National Student Money Survey that is released by an organisation called <strong>Save the Student</strong> (STS), 
                     which is an organisation dedicated to providing infomation about University life, Student Finance and the cost of univeristy, as well as providing additional information,
                     such as the best student bank accounts and how to budget at university. Their most recent survey from 2025 provided a much needed insight on how current Univeristy Students
                     feel towards their budgeting, especially as this is the first academic year in almost a decade to increase the cost of tuition fees. Some of the key findings from this survey are:
@@ -47,6 +47,7 @@ export default class extends AbstractView{
                     can go a long way, especially for University Students.
                     <br>
                     <br>Reference: https://www.savethestudent.org/money/surveys/student-money-survey-2025-results.html - Jake Butler in Student Money Surveys
+                    </p>
                 </div>
                 </div>
             </div>
@@ -58,7 +59,7 @@ export default class extends AbstractView{
                 </h2> 
                 <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
                 <div class="accordion-body">
-                Within this article, 25 students from universities across England wherer interviewed to help gain a better understanding of the challenges from the rising cost of living.
+                <p>Within this article, 25 students from universities across England wherer interviewed to help gain a better understanding of the challenges from the rising cost of living.
                 Some quotes from the interview really caught our attention:
                 <ul>
                     <br>
@@ -73,6 +74,7 @@ export default class extends AbstractView{
                 and saving money where you can, as prices in the UK only seem to be rising each year.
                 <br>
                 <br>Reference: https://www.ons.gov.uk/peoplepopulationandcommunity/educationandchildcare/articles/studentvoicesexperiencesoftherisingcostofliving/2023-09-06 - Hayley Swain
+                </p>
                 </div>
             </div>
             <div class="accordion-item">
@@ -83,7 +85,7 @@ export default class extends AbstractView{
                 </h2>
                 <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
                 <div class="accordion-body">
-                More recently, the government have announced that if you're from a low-income family and studying certain subjects full-time at university, from 2028/2029, you will be able to
+                <p>More recently, the government have announced that if you're from a low-income family and studying certain subjects full-time at university, from 2028/2029, you will be able to
                 get a maintenance grant, which you don't have to pay back. This is being issued to help break down finnancial barriers so that students can access the opportunities higher education offers.
                 <br><br>
                 The amount you will recieve will depend on your household's income. For example, if household income is  £25,000 or less a year, then you could get up to <strong>£1,000 a year</strong>
@@ -99,6 +101,7 @@ export default class extends AbstractView{
                 </ul>
 
                 <br> Reference: http://educationhub.blog.gov.uk/2025/11/what-the-budget-means-for-young-people/
+                </p>
                 </div>
                 </div>
             </div>

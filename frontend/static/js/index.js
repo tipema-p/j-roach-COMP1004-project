@@ -108,6 +108,7 @@ document.getElementById('themeToggle').addEventListener('click', function() {
 
 
 
+
 //calls the budget tracker calculator, and allows it to be outputted on teh webpage
 new BudgetTracker("#track");
 
