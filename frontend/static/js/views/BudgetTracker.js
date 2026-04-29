@@ -37,7 +37,7 @@ export default class BudgetTracker {
         <tbody>
             <tr>
             <td colspan="5" class="controls">
-                <button type="button" class="new-entry">New Entry</button>
+                <button type="button" class="new-entry">+ New Entry</button>
             </td>   <!--Will allow the user to add more data when the button is pressed -->
             </tr>
         </tbody>

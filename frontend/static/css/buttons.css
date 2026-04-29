@@ -2,7 +2,7 @@
     height: 15px;
     width: 15px;
 }
-
+/*CSS for button linked to Light mode and Dark mode toggle */
 #themeToggle{
     outline: auto;
 }
@@ -196,4 +196,25 @@ body.dark-mode .custom-popover {
   background: #555;
 }
 
+/*CSS for the new-entry button, located under the budget tracker table */
+.new-entry{
+    outline: auto;
+    outline-color: black;
+    color: black;
+}
 
+.new-entry:hover{
+    color: #009578;
+    outline-color: #009578;;
+    transition: 0.25s;
+}
+
+body.dark-mode .new-entry{
+    color: white;
+}
+
+body.dark-mode .new-entry:hover{
+    color: #009578;
+    outline-color: #009578;;
+    transition: 0.25s;
+}

@@ -1,4 +1,6 @@
-
+#offcanvasNavbarLabel{
+  color: #009578;
+}
 
 body {
  /* Light mode (default) */
@@ -39,6 +41,7 @@ body {
  .dropdown-menu {
  background-color: lightgray;
  color: black;
+ outline: auto;
  transition: 0.5s;
  }
 
@@ -47,6 +50,10 @@ body {
  color: black;
  transition: 0.5s;
  }
+
+.dropdown-item:hover {
+  background-color: #009578
+}
 
  .accordion-body {
  background-color: lightgray;
@@ -117,6 +124,7 @@ button.accordion-button:focus{
  body.dark-mode .dropdown-menu{
  background-color: #555;
  color: white;
+ outline: auto;
  transition: 0.5s;
  }
 
@@ -125,6 +133,10 @@ button.accordion-button:focus{
  color: white;
  transition: 0.5s;
  }
+
+body.dark-mode .dropdown-item:hover {
+  background-color: #009578
+}
 
   body.dark-mode .accordion-body{
  background-color: #555;

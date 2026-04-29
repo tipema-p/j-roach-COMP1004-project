@@ -49,7 +49,7 @@ export default class extends AbstractView{
                 </div>
                 <div class="col">
                  <p>
-                    See all of the recent articles added to our website!
+                    See all of the recent articles added to our website about Student Budgeting!
                  </p>
                 
                 <p>
@@ -57,11 +57,15 @@ export default class extends AbstractView{
                  </p>
                 </div>
                 <div class="col">
-                One of four columns
-                </div>
-                <div class="col">
+                 <p>
+                    Want to know how to start Budgeting? Click the link below
+                 </p>
                 
+                <p>
+                    <a href="/posts/2" data-link>Start Budgeting now</a>.
+                 </p>
                 </div>
+                
             </div>
         </div>
 
