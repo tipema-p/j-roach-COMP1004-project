@@ -89,6 +89,7 @@ document.addEventListener("DOMContentLoaded", () => {
 if (localStorage.getItem('theme') === 'dark')
 {
  document.body.classList.add('dark-mode');
+ document.getElementById('themeToggle').textContent = "Toggle Dark Mode -> Light Mode"
 }
 document.getElementById('themeToggle').addEventListener('click', function() {
  document.body.classList.toggle('dark-mode');
@@ -96,10 +97,12 @@ document.getElementById('themeToggle').addEventListener('click', function() {
  if (document.body.classList.contains('dark-mode'))
  {
  localStorage.setItem('theme', 'dark');
+ document.getElementById('themeToggle').textContent = "Toggle Dark Mode -> Light Mode"
  }
  else
  {
  localStorage.setItem('theme', 'light');
+ document.getElementById('themeToggle').textContent = "Toggle Light Mode -> Dark Mode"
  }
 });
 

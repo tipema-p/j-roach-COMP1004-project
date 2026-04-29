@@ -3,6 +3,14 @@
     width: 15px;
 }
 
+#themeToggle{
+    outline: auto;
+}
+body.dark-mode #themeToggle{
+    outline: auto;
+    outline-color: white;
+}
+
 /*Code to create a tooltip, so that information can pop uo next to something while the user hovers over it */
 .tooltip {
   position: relative;
